@@ -1,27 +1,11 @@
 'use client'
-import { useState, useEffect } from 'react'
 import PromptOutput from './PromptOutput'
-import { generateLayout } from '../lib/generateLayout'
-import { generatePrompt } from '../lib/generatePrompt'
+import { useGenerator } from './GeneratorContext'
 
 export default function ResultPanel(){
-  const [inputPreview, setInputPreview] = useState<any>(null)
-  const [layoutResult, setLayoutResult] = useState<any>(null)
-  const [prompt, setPrompt] = useState('')
-
-  useEffect(()=>{
-    // listen to custom event fired by GeneratorForm when generating (simple approach)
-    const handler = (e:any)=>{
-      const s = e.detail
-      const layout = generateLayout(s)
-      const p = generatePrompt(s, layout)
-      setInputPreview(s)
-      setLayoutResult(layout)
-      setPrompt(p)
-    }
-    window.addEventListener('eds:generate', handler)
-    return ()=> window.removeEventListener('eds:generate', handler)
-  },[])
+  const { result } = useGenerator()
+  const layoutResult = result.layout
+  const prompt = result.prompt
 
   if(!layoutResult) return <div className="text-eGray-500">Generate a layout to see recommendations.</div>
 
