@@ -1,0 +1,4 @@
+[
+  { "title": "Brand Playbook A4", "description": "12 columns, 22mm margin, 5mm gutter, 4mm baseline", "details": {"columns":12,"margin":"22mm","gutter":"5mm","baseline":"4mm"} },
+  { "title": "Shopify 1440", "description": "12 columns, 1280px max width, 80px margin, 24px gutter", "details": {"columns":12,"maxWidth":"1280px","margin":"80px","gutter":"24px"} }
+]

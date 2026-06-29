@@ -1,0 +1,3 @@
+[
+  { "id": "prompt-1", "title": "Basic layout prompt", "template": "Create an editorial layout for {{pageType}} on {{canvasSize}} with {{contentDensity}} content density." }
+]

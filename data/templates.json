@@ -1,0 +1,3 @@
+[
+  { "id":"template-1", "name":"Default Playbook A4", "input": {"pageType":"Brand Playbook","canvasSize":"A4 Portrait","contentDensity":"Low","imageQuantity":"1","imageRole":"Hero","brandTone":"Neutral","outputTarget":"Design"} }
+]

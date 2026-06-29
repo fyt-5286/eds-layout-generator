@@ -1,0 +1,3 @@
+[
+  { "title": "Spacing System", "description": "Large whitespace for low density; compact spacing for high density.", "details": {"low":"large","high":"compact"} }
+]
